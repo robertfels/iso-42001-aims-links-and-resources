@@ -235,6 +235,10 @@ A practical, vendor-agnostic collection of links to help teams design, implement
   ISO 42001 and AI governance training programs  
   https://mitsm.de/schulung/ki-kompetenz
 
+- **ISO 42001 Visual Library**  
+  Free infographics and cheat sheets for ISO/IEC 42001 Clauses 4 to 10, all 38 Annex A controls and audit readiness.  
+  https://nelsambrose.github.io/ISO-42001-Visual-Library/
+
 ---
 
 ## Economics & Strategy
